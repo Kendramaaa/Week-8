@@ -1,0 +1,8 @@
+# Prevent direcotry listing
+Options -indexes
+
+# Allow images files
+<FilesMatch "\.(jpg|jpeg|png|gif)$">
+Order Allow,Deny
+Allow from all
+</FilesMatch>
